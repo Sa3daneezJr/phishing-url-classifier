@@ -12,10 +12,10 @@ I compared two approaches: hand-made URL features with classic models, and a cha
 |---|---|---|---|---|
 | Logistic Regression (19 hand-made features) | 0.78 | 0.51 | 0.58 | 0.54 |
 | Random Forest (19 hand-made features) | 0.90 | 0.82 | 0.75 | 0.78 |
-| **Character n-gram (3-5) TF-IDF + Logistic Regression** | **~0.97** | **~0.93** | **~0.95** | **~0.94** |
+| **Character n-gram (3-5) TF-IDF + Logistic Regression** | **~0.97** | **~0.92** | **~0.95** | **~0.94** |
 
 **Confusion matrix (Random Forest, test set):** 74,729 legitimate URLs correct, 3,840 wrongly flagged as phishing, 17,031 phishing URLs caught, 5,829 missed.
-**Confusion matrix (n-gram model):** about 1,800 legitimate URLs wrongly flagged and about 1,100 phishing URLs missed.
+**Confusion matrix (n-gram model):** 76,746 legitimate URLs correct, 1,833 wrongly flagged as phishing, 21,734 phishing URLs caught, 1,126 missed.
 
 **Most important hand-made features (Random Forest):** host entropy, path length, URL length, number of suspicious words (login, verify, ...), digit count.
 
